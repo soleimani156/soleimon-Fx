@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soleimon FX — تحلیل ساختار بازار</title>
+<link rel="icon" href="icon.png">
+<meta name="theme-color" content="#080b12">
+<style>
+:root{--bg:#080b12;--panel:#0f1420;--panel2:#151c2b;--line:#1e2838;
+  --txt:#e6edf7;--dim:#7f8ca3;--up:#12d68c;--dn:#ff4d6d;--gold:#f3b340;--acc:#4ea8ff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);
+  font-family:-apple-system,"Noto Sans Arabic",system-ui,sans-serif;font-size:15px;line-height:1.9;
+  background-image:radial-gradient(ellipse at 50% -10%,#1a2740 0%,transparent 55%);background-repeat:no-repeat}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px 60px}
+header{padding:46px 0 26px;text-align:center}
+.logo{width:74px;height:74px;border-radius:20px;margin:0 auto 16px;
+  background:linear-gradient(145deg,#f3b340,#c9861f);display:grid;place-items:center;
+  font-weight:900;color:#20140a;font-size:19px;letter-spacing:-.5px;
+  box-shadow:0 10px 30px rgba(243,179,64,.3)}
+h1{font-size:26px;margin:0 0 6px;font-weight:800;letter-spacing:-.3px}
+.sub{color:var(--dim);font-size:13.5px;margin:0}
+.hero{margin:26px 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.hero img{width:100%;display:block}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:14px;font-size:16px;font-weight:800;
+  text-align:center;text-decoration:none;cursor:pointer;transition:.15s;
+  background:linear-gradient(145deg,#4ea8ff,#2b7ad6);color:#04121f;margin-bottom:10px}
+.btn:active{transform:scale(.985)}
+.btn.gold{background:linear-gradient(145deg,#f3b340,#d19520);color:#20140a}
+.btn.ghost{background:var(--panel2);color:var(--txt);border:1px solid var(--line)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+h2{font-size:14px;color:var(--gold);margin:0 0 12px;font-weight:700;
+  display:flex;align-items:center;gap:7px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+ul{margin:0;padding-inline-start:20px;color:#c3cede;font-size:13.5px}
+li{margin-bottom:7px}
+.price{display:flex;align-items:baseline;gap:10px;justify-content:center;margin:6px 0 4px}
+.price .n{font-size:40px;font-weight:900;direction:ltr;letter-spacing:-1px}
+.price .u{color:var(--dim);font-size:13px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f{background:var(--panel2);border-radius:12px;padding:12px}
+.f .t{font-size:13px;font-weight:700;margin-bottom:3px}
+.f .d{font-size:11.5px;color:var(--dim);line-height:1.7}
+.dis{font-size:11.5px;color:#8e9bb0;line-height:1.9;border:1px solid rgba(255,77,109,.2);
+  background:rgba(255,77,109,.05);border-radius:14px;padding:15px;margin-top:10px}
+.dis b{color:#ff8fa3}
+footer{text-align:center;color:var(--dim);font-size:11.5px;padding:20px 0;line-height:1.9}
+.badge{display:inline-block;font-size:11px;padding:3px 10px;border-radius:20px;
+  border:1px solid rgba(243,179,64,.4);background:rgba(243,179,64,.1);color:var(--gold);margin-bottom:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="logo">S·FX</div>
+  <h1>Soleimon FX</h1>
+  <p class="sub">تحلیل ساختار بازار — نقدینگی · ۳ درایو · دیاموند</p>
+</header>
+
+<div class="badge">● دادهٔ بازار درون‌برنامه‌ای · آفلاین‌پذیر</div>
+
+<div class="hero">
+  <svg viewBox="0 0 560 300" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#12d68c" stop-opacity=".35"/>
+        <stop offset="1" stop-color="#12d68c" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <rect width="560" height="300" fill="#0b1019"/>
+    <g stroke="#1e2838" stroke-width="1">
+      <line x1="0" y1="70" x2="560" y2="70"/><line x1="0" y1="140" x2="560" y2="140"/>
+      <line x1="0" y1="210" x2="560" y2="210"/>
+    </g>
+    <path d="M0 210 L60 190 L110 205 L160 170 L210 185 L260 140 L310 155 L360 110 L410 125 L460 85 L510 100 L560 60"
+          fill="none" stroke="#12d68c" stroke-width="2.5"/>
+    <path d="M0 210 L60 190 L110 205 L160 170 L210 185 L260 140 L310 155 L360 110 L410 125 L460 85 L510 100 L560 60 L560 300 L0 300 Z"
+          fill="url(#g)"/>
+    <line x1="0" y1="60" x2="560" y2="60" stroke="#f3b340" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="552" y="52" fill="#f3b340" font-size="11" text-anchor="end" font-family="monospace">BSL</text>
+    <circle cx="460" cy="85" r="5" fill="#f3b340"/>
+  </svg>
+</div>
+
+<div class="card">
+  <h2>۰۳ — ارزش پیشنهادی</h2>
+  <div class="feat">
+    <div class="f"><div class="t">🎯 سطوح نقدینگی</div><div class="d">BSL/SSL روز قبل و سقف/کف سشن‌ها، با نشان «شکار شده»</div></div>
+    <div class="f"><div class="t">⚙️ شمارش ۳ درایو</div><div class="d">پیوت‌های ۵ دقیقه و تبدیل به ساختار دیاموند</div></div>
+    <div class="f"><div class="t">🕰 لِوِل سشن</div><div class="d">آسیا · لندن · نیویورک به وقت نیویورک</div></div>
+    <div class="f"><div class="t">📐 ATR و رنج</div><div class="d">سنجش ریسک برای هر ستاپ</div></div>
+    <div class="f"><div class="t">⏳ وردیکت صریح</div><div class="d">«SETUP NOT CONFIRMED» وقتی شرایط کامل نیست</div></div>
+    <div class="f"><div class="t">📴 آفلاین</div><div class="d">روی صفحهٔ اصلی نصب می‌شود، بدون اینترنت کار می‌کند</div></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>📲 نصب روی اندروید</h2>
+  <ul>
+    <li>اپ با مرورگر <b>Chrome</b> باز می‌شود</li>
+    <li>منوی سه‌نقطه → <b>«نصب برنامه»</b></li>
+    <li>آیکون <b>S·FX</b> روی صفحهٔ اصلی می‌آید</li>
+    <li>از این پس بدون نوار آدرس و بدون اینترنت باز می‌شود</li>
+  </ul>
+  <a class="btn gold" href="index.html">باز کردن اپ</a>
+</div>
+
+<div class="card">
+  <h2>💳 خرید</h2>
+  <p style="color:#c3cede;font-size:13.5px;margin:0 0 14px">
+    لایسنس یک‌ساله. پس از پرداخت، لینک دانلود و کلید فعال‌سازی برای شما ارسال می‌شود.
+  </p>
+  <div class="price"><span class="n">—</span><span class="u">تومان / سال</span></div>
+  <p style="color:var(--dim);font-size:12px;text-align:center;margin:0 0 14px">
+    قیمت را در این بخش وارد کنید
+  </p>
+  <a class="btn" href="#" onclick="alert('درگاه پرداخت هنوز وصل نشده'); return false;">خرید و دریافت لینک</a>
+  <a class="btn ghost" href="tel:+98" >تماس با پشتیبانی</a>
+</div>
+
+<div class="card">
+  <h2>🔐 محافظت از فایل</h2>
+  <p style="color:#c3cede;font-size:13px;margin:0">
+    نسخهٔ فروشی به‌صورت <b>فایل محافظت‌شده</b> با رمز و واترمارک خریدار تحویل داده می‌شود.
+    برای امنیت کامل‌تر، نسخهٔ ابری با لایسنس آنلاین توصیه می‌شود.
+  </p>
+</div>
+
+<div class="dis">
+  <b>⚠️ سلب مسئولیت</b><br>
+  این ابزار تنها برای <b>آموزش و تحلیل تکنیکال</b> است. هیچ سیگنالی تضمین سود نیست و
+  این برنامه مشاورهٔ مالی یا سرمایه‌گذاری ارائه نمی‌دهد. دادهٔ بازار ممکن است تأخیر داشته باشد
+  و کندل جاری ممکن است ناتمام باشد. معاملات فارکس و طلا ریسک بالا دارند و ممکن است
+  منجر به از دست دادن کل سرمایه شود. تمامی تصمیم‌های معاملاتی و مسئولیت حقوقی آن
+  بر عهدهٔ کاربر است. این برنامه وابسته به هیچ دورهٔ آموزشی یا برند شخص ثالثی نیست.
+</div>
+
+<footer>
+  Soleimon FX © ۱۴۰۵<br>
+  ساخته‌شده برای تحلیلگران مستقل
+</footer>
+
+</div>
+</body>
+</html>

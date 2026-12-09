@@ -1,0 +1,27 @@
+{
+  "name": "Soleimon FX — تحلیل ساختار بازار",
+  "short_name": "Soleimon",
+  "description": "ابزار تحلیلی ساختار بازار بر پایهٔ نقدینگی و مارکت‌میکر",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
